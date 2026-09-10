@@ -1,9 +1,14 @@
 # Hero Wasep
 
-- Rebranding ID: 67ee1f281605063f396dcd4a
-- User ID: 65422d9593ec58036d2f3480
-- App name: Hero Wasep
-- Product name: Button Sender
+Hero Wasep by Hero Wasep.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/daff66bd-ffb6-49b3-a746-6f183c6ad142.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/daff66bd-ffb6-49b3-a746-6f183c6ad142.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/67ee1f281605063f396dcd4a/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **Hero Wasep** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/67ee1f281605063f396dcd4a/releases/latest) and reinstall.
